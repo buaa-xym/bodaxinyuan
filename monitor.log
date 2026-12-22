@@ -390,3 +390,5 @@
 [2026-12-22 01:01:50] 无法获取账号资料（生日/性别），请重新登录: python bdaxinyuan_monitor.py --login
 [2026-12-22 07:33:32] 读取账号资料失败（ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='qnrc.bdalife.cn', port=443): Max retries exceeded with url: /api/customer/customer/applet/get_customer_info (Caused by ConnectTimeoutError(<HTTPSConnection(host='qnrc.bdalife.cn', port=443) at 0x7fa643bfd940>, 'Connection to qnrc.bdalife.cn timed out. (connect timeout=30)'))"))）
 [2026-12-22 07:33:32] 无法获取账号资料（生日/性别），请重新登录: python bdaxinyuan_monitor.py --login
+[2026-12-22 15:19:06] 读取账号资料失败（ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='qnrc.bdalife.cn', port=443): Max retries exceeded with url: /api/customer/customer/applet/get_customer_info (Caused by ConnectTimeoutError(<HTTPSConnection(host='qnrc.bdalife.cn', port=443) at 0x7f0025201910>, 'Connection to qnrc.bdalife.cn timed out. (connect timeout=30)'))"))）
+[2026-12-22 15:19:06] 无法获取账号资料（生日/性别），请重新登录: python bdaxinyuan_monitor.py --login
